@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<htm lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotos multiplataformas</title>
+</head>
+<body>
+    <H1>Trabalhando com Fotos</H1>
+    <p>Tente abrir esse site em vários dispositivos diferentes ou simplesmente aumente e diminua o tamanho do seu navegador</p>
+
+    <picture>
+        <source media="(min-width:1050px)" srcset="imagens/foto-g.png" type="image/png">
+        <source media="(min-width:750px)" srcset="imagens/foto-m.png" type="image/png">
+        <img src="imagens/foto-p.png" alt="Imagem flexível">
+    </picture>
+    <h1>Trabalhando com áudios</h1>
+    <p>vamos aprender a reproduzir áudios em HTML5</p>
+    <!--Audio src midia= play--> <p>EU e Ela (Alexandre Pires)</p>
+    <audio  preload="metadata" controls >
+        <source src="midia/Alexandre Pires - Eu e Ela (O Baile do Nêgo Véio - Ao Vivo Em Jurerê) [Clipe Oficial](MP3_320K).mp3" type="audio/mpeg">
+    </audio>
+    <audio preload="metadata" controls >
+       <source src="midia/02 - Dengo - João Gomes.mp3" type="audio/mpeg">
+    </audio>
+</body>
+</htm>
